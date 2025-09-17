@@ -8,3 +8,6 @@ Agent Payment Protocol調査用のリポジトリ
 - [Deepwiki - google-agentic-commerce/AP2](https://deepwiki.com/google-agentic-commerce/AP2)
 - [GitHub - google-agentic-commerce/a2a-x402](https://github.com/google-agentic-commerce/a2a-x402)
 - [Deepwiki - google-agentic-commerce/AP2](https://deepwiki.com/google-agentic-commerce/a2a-x402)
+- [Agent Payments Protocol: Building Verifiable Trust for Agentic Commerce](https://developer.paypal.com/community/blog/PayPal-Agent-Payments-Protocol/)
+- [MCP Server with x402](https://docs.cdp.coinbase.com/x402/mcp-server)
+- [GitHub - Coinbase/x402](https://github.com/coinbase/x402)
