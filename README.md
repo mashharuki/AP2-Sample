@@ -11,3 +11,4 @@ Agent Payment Protocol調査用のリポジトリ
 - [Agent Payments Protocol: Building Verifiable Trust for Agentic Commerce](https://developer.paypal.com/community/blog/PayPal-Agent-Payments-Protocol/)
 - [MCP Server with x402](https://docs.cdp.coinbase.com/x402/mcp-server)
 - [GitHub - Coinbase/x402](https://github.com/coinbase/x402)
+- [DeepWiki 概要解説](https://deepwiki.com/search/ap2_6e5e8032-590c-4ff9-8b5a-5a4ddf00767c)
